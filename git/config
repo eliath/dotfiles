@@ -2,13 +2,10 @@
    name = Elias Martinez Cohen
 [diff]
    renames = true
-   tool = opendiff
 [http]
    postBuffer = 524288000
 [color]
    ui = true
-[merge]
-   tool = opendiff
 [core]
    excludesfile = ~/dotfiles/git/ignore
    compression = 9
