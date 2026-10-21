@@ -29,6 +29,9 @@ async-backend = epoll
 # Convenience
 copy-on-select = clipboard
 keybind = shift+ctrl+r=clear_screen
+# Handy (voice to text) pastes with Shift+Insert, because Toshy remaps the Ctrl
+# in a synthetic Ctrl+V. Ghostty's default pastes the primary selection here.
+keybind = shift+insert=paste_from_clipboard
 keybind = super+key_d=new_split:right
 keybind = super+shift+key_d=new_split:down
 # macOS only, no effect on Linux
