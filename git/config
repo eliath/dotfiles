@@ -20,8 +20,6 @@
    changed = yellow
 [include]
    path = ./aliases
-[credential]
-   helper = osxkeychain
 [pager]
    branch = false
 [pack]
