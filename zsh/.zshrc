@@ -113,6 +113,12 @@ if command -v atuin >/dev/null; then
   eval "$(atuin init zsh)"
 fi
 
+# T3 Code's terminal on Linux: Toshy sends this for Option+Backspace.
+# Load after Prezto, which resets all keymaps.
+if [[ "$(uname)" == "Linux" ]]; then
+  bindkey '^H' backward-kill-word
+fi
+
 # AppImage sets ARGV0 to the AppImage path, which mise reads to identify the
 # shim being called. Unset it before activating mise so it doesn't mistake
 # AppImages for shims.
